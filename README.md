@@ -1,6 +1,6 @@
-# 🤖 FuseMachines AI MicroDegree 2026
-
 <div align="center">
+
+# 🤖 FuseMachines AI MicroDegree 2026
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -16,258 +16,75 @@
 
 ---
 
-## 📌 About This Repository
+## About This Repository
 
-This repository contains all coursework, assignments, and solutions completed as part of the **FuseMachines AI MicroDegree Program (2026)**. The program is a structured, project-based AI education initiative by [Fusemachines](https://fusemachines.com), progressing from Python & data wrangling in Week 1 to building production-style FastAPI + PostgreSQL + Docker applications in Weeks 2 and 3.
+This repository contains coursework, assignments, notebooks, project code, datasets, and learning materials from Weeks 1–15 of the **FuseMachines AI MicroDegree Program (2026)**. Each week's materials are organized in its corresponding `WeekN/` folder.
 
----
+## Weekly assignments and materials
 
-## 📁 Repository Structure
+| Week | Assignment focus | Main files and materials |
+|---|---|---|
+| [Week 1](Week1/) | Data wrangling, exploratory analysis, and SQL | [Heart attack data-wrangling notebook](Week1/Wk_1_Data_Wrangling_HeartAttack.ipynb), [SQL assignment](Week1/Week%201%20SQL%20Assignment.pdf), [datasets and SQL sample database](Week1/) |
+| [Week 2](Week2/) | REST API development with FastAPI, PostgreSQL, and Docker | [Task briefs](Week2/), [API project](Week2/AssignmentWeek2/) |
+| [Week 3](Week3/) | Natural-language-to-SQL generation, validation, and execution | [Task briefs](Week3/), [SQL generator project](Week3/AssignmentWeek3/), [task solution documents](Week3/Task%20Docs%20Solutions/) |
+| [Week 4](Week4/) | Statistical machine learning and linear models | [Linear models assignment notebook](Week4/W4_Linear_Models_Assignment.ipynb), [assignment PDFs](Week4/), [Telco churn data](Week4/telco-customer-churn/) |
+| [Week 5](Week5/) | Tree-based models and ensembles | [Assignment notebook](Week5/W5_Tree_Based_Models_%26_Ensembles_Assignment.ipynb), [project guide](Week5/W5_Project_Guide.pdf), [resource guide](Week5/W5_Tree-Based%20Models%20%26%20Ensembles_Assignment%20Resource%20Guide.pdf) |
+| [Week 6](Week6/) | Probabilistic models and Bayesian inference | [Assignment notebook](Week6/W6_Probabilistic_Models_Assignment.ipynb), [project and resource guides](Week6/) |
+| [Week 7](Week7/) | Clustering and customer market segmentation | [Assignment notebook](Week7/Week_7_Clustering_Assignment.ipynb), [assignment and roadmap](Week7/), [clustering reading materials](Week7/Reading%20Materials/) |
+| [Week 8](Week8/) | Time-series forecasting | [Forecasting assignment notebook](Week8/W8_Forecasting_Assignment.ipynb), [project and resource guides](Week8/), [forecasting brief](Week8/Time%20Series%20Forecasting.pdf) |
+| [Week 9](Week9/) | Neural networks and deep-learning foundations | [Neural network assignment notebook](Week9/Week9_Neural_Network.ipynb) |
+| [Week 10](Week10/) | Image processing and computer vision | [Image-processing notebook](Week10/Week10_Image_Processing.ipynb), [assignment images](Week10/Week10Images/) |
+| [Week 11](Week11/) | Deep-learning computer vision and CNNs | [Assignment notebook](Week11/W11_CV_Assignment_Notebook.ipynb), [project guide](Week11/W11_CV_Project_Guide.pdf), [resource guide](Week11/W11_CV_Resource_Guide.pdf), [CNN notes](Week11/Cnn%20Models.pdf), [data](Week11/data/) |
+| [Week 12](Week12/) | Natural language processing and customer-support named entity recognition | [NLP assignment notebook](Week12/Week12_NLP.ipynb), [NLP assignment brief](Week12/W12_%20Natural%20Language%20Processing.pdf), [resources](Week12/Resources/) |
+| [Week 13](Week13/) | Sequence learning and LSTMs for text classification | [LSTM assignment notebook](Week13/LSTMs_for_Text_Classification.ipynb), [sequence-learning brief](Week13/W13_%20Sequence%20Learning.pdf), [resources](Week13/Resources/) |
+| [Week 14](Week14/) | Fine-tuning transformers for intent classification and agentic routing | [Assignment notebook](Week14/Week14_Agentic_Routing_Fine_Tuning_Transformers_for_Intent_Classification.ipynb), [assignment brief](Week14/W14_%20Assignment.pdf), [online-learning roadmap](Week14/W14-Online-Learning-Roadmap.pdf), [lecture slides](Week14/CME295_Standford_Slides/) |
+| [Week 15](Week15/) | Applied AI: building a multi-provider assistant with RAG and tools | [Assignment brief](Week15/W15_Assignment.pdf), [applied AI roadmap](Week15/W15_Applied%20AI_roadmap.pdf), [AI Assistant project](Week15/AI_Assistant/), [project README](Week15/AI_Assistant/README.md) |
 
-    FuseMachines-AI-MicroDegree-2026/
-    │
-    ├── Week1/                                          # Data Wrangling & SQL
-    │   ├── Wk_1_Data_Wrangling_HeartAttack.ipynb      # Main Jupyter Notebook
-    │   ├── Wk_1_Data_Wrangling_HeartAttack.pdf        # Assignment PDF
-    │   ├── clinical_data.csv                           # Dataset
-    │   ├── lifestyle_factors.csv                       # Dataset
-    │   ├── patient_demographics.csv                    # Dataset
-    │   ├── mysqlsampledatabase.sql                     # SQL sample database
-    │   ├── SQL Assignment.docx                         # SQL assignment doc
-    │   ├── Week 1 SQL Assignment.pdf                   # SQL assignment PDF
-    │   └── source/                                     # Source/reference materials
-    │
-    ├── Week2/                                          # FastAPI + PostgreSQL + Docker
-    │   ├── Task1_Week2.pdf                             # Task descriptions
-    │   ├── Task2_Week2.pdf
-    │   ├── Task3_Week2.pdf
-    │   └── AssignmentWeek2/
-    │       ├── app/
-    │       │   ├── main.py                             # FastAPI entry point
-    │       │   ├── models.py                           # SQLAlchemy models
-    │       │   ├── schemas.py                          # Pydantic schemas
-    │       │   ├── crud.py                             # CRUD operations
-    │       │   ├── database.py                         # DB connection setup
-    │       │   ├── router.py                           # API routes
-    │       │   ├── counts_router.py                    # Count-based routes
-    │       │   ├── logger.py                           # Logging setup
-    │       │   ├── app.log                             # Log file
-    │       │   └── requirements.txt                    # Python dependencies
-    │       ├── .devcontainer/
-    │       │   └── devcontainer.json                   # VS Code dev container config
-    │       ├── docker-compose.yml                      # Docker Compose config
-    │       ├── Dockerfile                              # Docker image definition
-    │       ├── seed.sql                                # Database seed data
-    │       ├── .env                                    # Environment variables (not committed)
-    │       └── .gitignore
-    │
-    ├── Week3/                                          # AI-Powered SQL Generator
-    │   ├── Week3_Task1_Assignment.pdf                  # Task descriptions
-    │   ├── Week3_Task2_Assignment.pdf
-    │   ├── Week3_Task3_Assignment.pdf
-    │   ├── Week3_Task4_Assignment.pdf
-    │   ├── seed.sql                                    # Database seed data
-    │   ├── Task Docs Solutions/                        # Submitted solution documents
-    │   │   ├── Task 1 Part 1.pdf
-    │   │   ├── Task 1 Part 2.pdf
-    │   │   └── Task 2.pdf
-    │   │   ├── Task 3.pdf
-    │   └── AssignmentWeek3/
-    │       ├── app/
-    │       │   ├── agent.py                            # ⭐ Run this for the FastAPI server
-    │       │   ├── main.py                             # ⭐ Run this to process all 50 SQL questions
-    │       │   ├── sql_generator.py                    # AI-powered SQL generation
-    │       │   ├── sql_executor.py                     # SQL execution logic
-    │       │   ├── sql_validator.py                    # SQL validation logic
-    │       │   ├── database.py                         # DB connection setup
-    │       │   ├── schema.py                           # Pydantic schemas
-    │       │   ├── logger.py                           # Logging setup
-    │       │   ├── requirements.txt                    # Python dependencies
-    │       │   ├── .env                                # App-level env variables (not committed)
-    │       │   └── sql/
-    │       │       └── sql_questions_only.csv          # 50 natural language SQL questions
-    │       ├── logs/
-    │       │   └── pipeline_results.json               # Output log of all 50 question given for assignment
-    │       │   └── app.log                             # Log file
-    │       ├── .devcontainer/
-    │       │   └── devcontainer.json                   # VS Code dev container config
-    │       ├── docker-compose.yml                      # Docker Compose config
-    │       ├── Dockerfile                              # Docker image definition
-    │       ├── seed.sql                                # Database seed data
-    │       ├── .env                                    # Environment variables (not committed)
-    │       └── .gitignore
-    │
-    └── .gitignore
+## Project highlights
 
----
+- **Week 2:** A FastAPI and PostgreSQL application, with its Docker configuration and task briefs, is in [`Week2/AssignmentWeek2/`](Week2/AssignmentWeek2/).
+- **Week 3:** The SQL generation project and its task briefs and submitted solutions are in [`Week3/`](Week3/). The project processes natural-language questions through SQL generation, validation, and database execution.
+- **Week 15:** The AI Assistant application in [`Week15/AI_Assistant/`](Week15/AI_Assistant/) combines an LLM-backed chat interface, tool calling, and retrieval-augmented generation. See its [project README](Week15/AI_Assistant/README.md) for architecture and setup instructions.
 
-## 📅 Weekly Breakdown
+## Working with the materials
 
-### 🟢 Week 1 — Data Wrangling & SQL
+- Open a week's Jupyter notebook in Jupyter Lab or Jupyter Notebook. Check that week's folder for any associated data files, images, requirements, and guides.
+- Read the assignment PDF and resource guides alongside the corresponding notebook.
+- For Weeks 2, 3, and 15, follow the setup instructions in the relevant project folder before running the application.
+- Keep local credentials and `.env` files private; do not add API keys or passwords to source control.
 
-> *Exploring and cleaning real-world medical datasets using Python and SQL.*
+## Topics across the program
 
-**Topics Covered:**
-- Data wrangling with **Pandas**: loading, cleaning, merging, and transforming datasets
-- Exploratory Data Analysis (EDA) on a Heart Attack dataset
-- Handling missing values, data type conversion, and feature exploration
-- **SQL** fundamentals and querying using a sample MySQL database
+The coursework progresses from data wrangling and SQL through APIs, supervised machine learning, probabilistic modeling, clustering, forecasting, neural networks, computer vision, NLP, sequence models, transformers, and applied AI systems.
 
-**Key Files:**
-- `Wk_1_Data_Wrangling_HeartAttack.ipynb` — main notebook with full EDA and wrangling
-- `clinical_data.csv`, `lifestyle_factors.csv`, `patient_demographics.csv` — datasets used
-- `mysqlsampledatabase.sql` — SQL database for the SQL assignment
+## Tech Stack
 
-**Running Week 1:**
-
-    cd Week1
-    pip install pandas matplotlib seaborn jupyter
-    jupyter notebook
-
-Then open `Wk_1_Data_Wrangling_HeartAttack.ipynb`.
-
----
-
-### 🔵 Week 2 — REST API with FastAPI, PostgreSQL & Docker
-
-> *Building a production-style REST API backed by PostgreSQL, containerized with Docker.*
-
-**Topics Covered:**
-- Building REST APIs with **FastAPI**
-- Database modeling and ORM with **SQLAlchemy**
-- Data validation with **Pydantic** schemas
-- Connecting to **PostgreSQL** running inside Docker
-- Structuring a project with routers, CRUD operations, and logging
-- Containerizing the full application with **Docker** and **Docker Compose**
-
-**Key Files:**
-- `app/main.py` — FastAPI app entry point
-- `app/models.py` — database table definitions
-- `app/schemas.py` — request/response validation
-- `app/crud.py` — database operations
-- `app/router.py` & `app/counts_router.py` — API route handlers
-- `app/database.py` — PostgreSQL connection
-- `docker-compose.yml` — spins up FastAPI + PostgreSQL together
-- `seed.sql` — pre-populates the database with initial data
-
-**⚙️ Environment Setup**
-
-Create a `.env` file inside `Week2/AssignmentWeek2/` with the following:
-
-    POSTGRES_USER=your_postgres_username
-    POSTGRES_PASSWORD=your_postgres_password
-    POSTGRES_DB=your_database_name
-    POSTGRES_HOST=db
-    POSTGRES_PORT=5432
-
-**Running Week 2:**
-
-    cd Week2/AssignmentWeek2
-    docker-compose up --build
-
-API → `http://localhost:8000`
-Swagger Docs → `http://localhost:8000/docs`
-
----
-
-### 🟣 Week 3 — AI-Powered SQL Generator with FastAPI & PostgreSQL
-
-> *Building an intelligent pipeline that takes natural language input, generates SQL using an AI model, validates it, and executes it against a PostgreSQL database.*
-
-**Topics Covered:**
-- AI-powered **natural language to SQL** generation using an LLM API
-- SQL validation and safe execution pipelines
-- Building an **AI agent** (`agent.py`) to serve the FastAPI endpoints
-- Batch processing of 50 natural language questions sequentially via `main.py`
-- Advanced FastAPI project structure with modular components
-- PostgreSQL + Docker Compose setup
-- Logging pipeline results to `logs/pipeline_results.json`
-
-**Key Files:**
-
-| File | Purpose |
+| Technology | Use across the coursework |
 |---|---|
-| `app/agent.py` | ⭐ **Start the FastAPI server** — run this to launch the API |
-| `app/main.py` | ⭐ **Batch runner** — reads all 50 questions from the CSV and runs them sequentially |
-| `app/sql_generator.py` | Sends natural language prompts to the LLM, returns SQL queries |
-| `app/sql_validator.py` | Validates the generated SQL before execution |
-| `app/sql_executor.py` | Safely executes validated SQL against PostgreSQL |
-| `app/database.py` | PostgreSQL connection setup |
-| `app/schema.py` | Pydantic request/response schemas |
-| `app/sql/sql_questions_only.csv` | The 50 natural language questions (one per line) |
-| `logs/pipeline_results.json` | Output log — results of all 50 questions after running `main.py` |
-| `docker-compose.yml` | Spins up FastAPI + PostgreSQL together |
-| `seed.sql` | Pre-populates the database for query testing |
-| `Task Docs Solutions/` | Submitted PDF solution documents for the assignment |
+| **Python** | Core language for assignments, notebooks, and applications |
+| **Jupyter Notebook** | Interactive coursework and experiments |
+| **Pandas** | Data wrangling, analysis, and dataset preparation |
+| **SQL** | Relational queries and natural-language-to-SQL project work |
+| **FastAPI** | REST APIs in the Week 2 and Week 3 projects |
+| **PostgreSQL** | Relational database for the API and SQL-generation projects |
+| **Docker & Docker Compose** | Containerized project environments |
+| **scikit-learn** | Classical machine learning, clustering, and model evaluation |
+| **PyTorch** | Neural networks, CNNs, and sequence-learning coursework |
+| **OpenCV** | Image processing exercises |
+| **Transformers and LLM APIs** | Intent classification and applied AI assistant work |
+| **RAG and vector search** | Retrieval-augmented generation in the Week 15 assistant |
 
-**⚙️ Environment Setup**
+## Resources & References
 
-Create a `.env` file inside `Week3/AssignmentWeek3/` with the following:
-
-    POSTGRES_USER=your_postgres_username
-    POSTGRES_PASSWORD=your_postgres_password
-    POSTGRES_DB=your_database_name
-    POSTGRES_HOST=db
-    POSTGRES_PORT=5432
-    API_KEY=your_llm_api_key_here
-
-> ⚠️ Never commit your `.env` file. It is already listed in `.gitignore`.
-
-**Running Week 3:**
-
-**Step 1** — Start the full stack (FastAPI + PostgreSQL) with Docker:
-
-    cd Week3/AssignmentWeek3
-    docker-compose up --build
-
-API → `http://localhost:8000`
-Swagger Docs → `http://localhost:8000/docs`
-
-**Step 2** — To run all 50 SQL questions sequentially from the CSV:
-
-    cd Week3/AssignmentWeek3/app
-    python main.py
-
-This reads every question from `sql/sql_questions_only.csv` line by line, sends each one through the full pipeline (generate → validate → execute), and saves all results to `logs/pipeline_results.json`.
-
----
-
-## 🛠️ Tech Stack
-
-| Tool | Purpose |
-|---|---|
-| **Python 3.10+** | Core programming language |
-| **Jupyter Notebook** | Data wrangling and EDA (Week 1) |
-| **Pandas** | Data manipulation and analysis |
-| **FastAPI** | REST API framework (Weeks 2 & 3) |
-| **SQLAlchemy** | ORM for database modeling |
-| **Pydantic** | Data validation and schemas |
-| **PostgreSQL** | Relational database |
-| **Docker & Docker Compose** | Containerization and orchestration |
-| **LLM API** | AI-powered SQL generation (Week 3) |
-
----
-
-## 📋 Prerequisites
-
-- Python 3.10+
-- Docker & Docker Compose installed
-- A valid LLM API key (for Week 3)
-- Jupyter Notebook (for Week 1 only)
-
----
-
-## 📚 Resources & References
-
-- [FuseMachines Official Website](https://fusemachines.com)
+- [FuseMachines](https://fusemachines.com/)
+- [Python Documentation](https://docs.python.org/3/)
+- [Jupyter Documentation](https://docs.jupyter.org/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [scikit-learn Documentation](https://scikit-learn.org/stable/)
+- [PyTorch Documentation](https://pytorch.org/docs/stable/)
+- [OpenCV Documentation](https://docs.opencv.org/)
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
 - [SQLAlchemy Documentation](https://docs.sqlalchemy.org/)
-- [Docker Documentation](https://docs.docker.com/)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
-- [Pandas Documentation](https://pandas.pydata.org/docs/)
-
----
-
-<div align="center">
-<i>Built with curiosity, debugged with patience. 🚀</i>
-</div>
+- [Docker Documentation](https://docs.docker.com/)
+- [Hugging Face Transformers Documentation](https://huggingface.co/docs/transformers/)
